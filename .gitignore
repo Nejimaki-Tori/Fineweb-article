@@ -4,4 +4,7 @@
 /isp_template
 redacted*
 /old_data
-
+/dev.env
+/Article/old
+*.jsonl
+*.numbers
