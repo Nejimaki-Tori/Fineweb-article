@@ -8,3 +8,4 @@ redacted*
 /Article/old
 *.jsonl
 *.numbers
+/Article/gemini_review/convert.py
